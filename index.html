@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>体育行业招聘岗位大数据分析成果展示</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Microsoft YaHei", sans-serif;
+        }
+        body {
+            max-width: 1250px;
+            margin: 0 auto;
+            padding: 40px 25px;
+            color: #222;
+            line-height: 1.9;
+            background-color: #f8fafc;
+        }
+        h1 {
+            text-align: center;
+            color: #1a4b8c;
+            padding-bottom: 16px;
+            border-bottom: 3px solid #1a4b8c;
+            margin-bottom: 40px;
+        }
+        h2 {
+            color: #2c3e50;
+            margin: 32px 0 12px;
+            border-left: 5px solid #3474d0;
+            padding-left: 12px;
+        }
+        .image-block {
+            width: 85%;
+            margin: 24px auto;
+            text-align: center;
+        }
+        .image-block img {
+            max-width: 100%;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px #ddd;
+        }
+        .img-tip {
+            font-size: 14px;
+            color: #666;
+            margin-top: 6px;
+        }
+        .finebi-link {
+            display: inline-block;
+            background: #3474d0;
+            color: #fff;
+            text-decoration: none;
+            padding: 13px 28px;
+            border-radius: 6px;
+            font-size: 17px;
+            margin: 15px 0;
+        }
+        .finebi-link:hover {
+            background: #1a4b8c;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 20px 0;
+            background: #fff;
+        }
+        th, td {
+            border: 1px solid #d0d7e3;
+            padding: 11px;
+            text-align: center;
+        }
+        th {
+            background-color: #e8f0fe;
+        }
+        footer {
+            margin-top: 80px;
+            padding-top: 25px;
+            border-top: 1px solid #cbd5e1;
+            text-align: center;
+            color: #64748b;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+    <h1>体育行业招聘岗位大数据分析项目成果展示</h1>
+    <h2>项目概述</h2>
+    <p>本项目以体育行业网络招聘数据为研究对象，使用RPA工具采集92条原始招聘信息，通过Excel完成数据清洗、去重与格式标准化，最终得到86条有效数据。本次分析围绕岗位类型、学历要求、工作经验、用工企业、地域分布、技能需求六大维度展开，并借助FineBI制作可视化图表，全方位解析当下体育行业招聘现状。</p>
+    <p>研究一方面为体育专业求职者明确就业方向、能力提升重点；另一方面为院校优化课程、企业人才招聘提供数据参考，同时补充国内体育就业领域大数据量化分析相关研究。</p>
+
+    <div class="image-block">
+        <img src="dashboard.png" alt="FineBI可视化仪表板">
+        <p class="img-tip">图1：体育行业招聘数据可视化仪表板</p>
+    </div>
+
+    <h2>一、Excel数据统计</h2>
+    <table>
+        <tr>
+            <th>数据阶段</th>
+            <th>数据条数</th>
+            <th>处理说明</th>
+        </tr>
+        <tr>
+            <td>RPA原始采集数据</td>
+            <td>92</td>
+            <td>采集岗位、学历、经验、企业、地域等字段</td>
+        </tr>
+        <tr>
+            <td>Excel清洗后有效数据</td>
+            <td>86</td>
+            <td>剔除重复、空白数据，统一分类标准</td>
+        </tr>
+    </table>
+    <p>依托Excel完成分类计数、占比计算等基础统计，产出学历分布表、工作经验统计表、岗位类型统计表等数据成果。</p>
+
+    <h2>二、FineBI可视化分析</h2>
+    <p>本次使用FineBI制作饼图、柱状图、条形图等多种可视化图表，直观展示岗位结构、学历门槛、经验要求、地域分布等核心信息。</p>
+    <a href="http://localhost:37799/webroot/decision/link/ndnN" target="_blank" class="finebi-link">点击查看完整FineBI交互式仪表板</a>
+
+    <h2>三、小组成员及分工</h2>
+    <p>班级：休闲 1 班</p>
+    <p>小组成员：梁灏、周浩南、高傲博、朱达俊、张嘉洛、吴洲</p>
+    <p>分工：张嘉洛（数据获取与整理）；周浩南、朱达俊（可视化图表制作）；高傲博、吴洲（数据分析）；梁灏（报告撰写）</p>
+
+    <h2>四、核心分析结论</h2>
+    <p>1. 岗位结构：体育教学教练类岗位数量最多，是行业核心岗位；体育销售类岗位次之，运动康复、体育运营等新兴岗位占比较低。</p>
+    <p>2. 学历要求：大专、本科为主要学历门槛，基层岗位不限学历，硕士学历仅对应少量高端管理岗位。</p>
+    <p>3. 工作经验：企业优先招聘拥有1-3年工作经验的人员，零基础应届生有部分就业机会，资深岗位数量较少。</p>
+    <p>4. 地域与企业：岗位主要集中在上海等一线城市，用工主体以民办学校、体育培训机构为主。</p>
+    <p>5. 技能与薪资：专项运动技能、职业资格证书是求职核心优势；行业薪资透明度较低，多数岗位薪资标注为面议。</p>
+
+    <h2>五、相关建议</h2>
+    <p>针对学生：夯实专项运动技能，考取相关职业证书，积极积累实习经验，提升综合能力。</p>
+    <p>针对院校：增加实操实训课程，增设证书指导、新媒体、运动康复等拓展课程。</p>
+    <p>针对企业：公开岗位薪资信息，扩大应届生招聘规模，搭建新人培养体系。</p>
+
+    <footer>
+        &copy; 2026 休闲1班 体育行业招聘分析小组 版权所有
+    </footer>
+</body>
+</html>
